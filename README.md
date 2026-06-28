@@ -2,7 +2,7 @@
 
 > Built for **SBI Hackathon 2026 (Global Fintech Fest)**
 > Theme: Agentic AI & Emerging Tech · Problem Statement: Customer Acquisition
-> Team: **Syntax Sirens** — Om Jaiswal & Nysha Katiyar
+> Nysha Katiyar
 
 ---
 
