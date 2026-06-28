@@ -820,5 +820,231 @@
         "at": "2026-06-20T05:27:25.456Z"
       }
     ]
+  },
+  {
+    "id": "589d3609-f850-4635-bf07-4d845fec6418",
+    "createdAt": "2026-06-20T12:37:21.531Z",
+    "updatedAt": "2026-06-20T12:37:21.532Z",
+    "profile": {
+      "occupation": "unknown",
+      "primaryGoal": "unclear",
+      "urgency": "unknown",
+      "riskAppetite": "unknown",
+      "notes": ""
+    },
+    "score": null,
+    "tier": "cold",
+    "scoreReasoning": "",
+    "recommendedProducts": [],
+    "recommendationJustification": "",
+    "handoff": null,
+    "existingCustomer": null,
+    "stage": "conversation_started",
+    "messages": []
+  },
+  {
+    "id": "d9a70976-52bd-4fc0-ade0-dc782197470e",
+    "createdAt": "2026-06-20T12:37:21.542Z",
+    "updatedAt": "2026-06-20T12:37:21.542Z",
+    "profile": {
+      "occupation": "unknown",
+      "primaryGoal": "unclear",
+      "urgency": "unknown",
+      "riskAppetite": "unknown",
+      "notes": ""
+    },
+    "score": null,
+    "tier": "cold",
+    "scoreReasoning": "",
+    "recommendedProducts": [],
+    "recommendationJustification": "",
+    "handoff": null,
+    "existingCustomer": null,
+    "stage": "conversation_started",
+    "messages": []
+  },
+  {
+    "id": "cae90d51-3fe9-47c2-b166-d9d18c1298bb",
+    "createdAt": "2026-06-20T12:39:02.847Z",
+    "updatedAt": "2026-06-20T12:39:02.847Z",
+    "profile": {
+      "occupation": "unknown",
+      "primaryGoal": "unclear",
+      "urgency": "unknown",
+      "riskAppetite": "unknown",
+      "notes": ""
+    },
+    "score": null,
+    "tier": "cold",
+    "scoreReasoning": "",
+    "recommendedProducts": [],
+    "recommendationJustification": "",
+    "handoff": null,
+    "existingCustomer": null,
+    "stage": "conversation_started",
+    "messages": []
+  },
+  {
+    "id": "ba7dc4bc-4fbc-466a-a666-eb0f8a21634d",
+    "createdAt": "2026-06-20T12:39:02.852Z",
+    "updatedAt": "2026-06-20T12:45:54.666Z",
+    "profile": {
+      "occupation": "unknown",
+      "primaryGoal": "investment",
+      "urgency": "unknown",
+      "riskAppetite": "unknown",
+      "notes": "Existing customer with idle balance of ₹3,10,000"
+    },
+    "score": null,
+    "tier": "cold",
+    "scoreReasoning": "",
+    "recommendedProducts": [],
+    "recommendationJustification": "",
+    "handoff": null,
+    "existingCustomer": {
+      "customerId": "SBI1001",
+      "name": "Riya Sharma",
+      "relationshipSince": "2019",
+      "existingProducts": [
+        "SBI Savings Plus Account"
+      ],
+      "recentActivity": [
+        "Salary credit of ₹85,000 on the 1st of every month",
+        "No active SIP or investment product",
+        "Large idle balance averaging ₹3,10,000 over the last 3 months"
+      ],
+      "lifeSignals": [
+        "Salaried, stable income for 2+ years",
+        "No existing investment or insurance product"
+      ],
+      "segment": "salaried"
+    },
+    "stage": "qualifying",
+    "messages": [
+      {
+        "role": "user",
+        "text": "vbnm,",
+        "at": "2026-06-20T12:39:27.038Z"
+      },
+      {
+        "role": "model",
+        "text": "Hello, I'm Saarthi, your SBI onboarding concierge. How can I assist you today? Are you an existing SBI customer or looking to start a new relationship with us?",
+        "at": "2026-06-20T12:39:27.647Z"
+      },
+      {
+        "role": "user",
+        "text": "yes existing",
+        "at": "2026-06-20T12:39:35.300Z"
+      },
+      {
+        "role": "model",
+        "text": "I didn't quite get your customer ID. Could you please share it with me so I can look up your profile and personalize our conversation?",
+        "at": "2026-06-20T12:39:36.282Z"
+      },
+      {
+        "role": "user",
+        "text": "SBI1001",
+        "at": "2026-06-20T12:39:57.950Z"
+      },
+      {
+        "role": "model",
+        "text": "Hi Riya, thanks for sharing your customer ID. I see you've been with us since 2019 and have a Savings Plus Account. I also notice that you have a large idle balance averaging ₹3,10,000 over the last 3 months. Are you considering investing this amount or would you like to explore options to grow it?",
+        "at": "2026-06-20T12:39:59.254Z"
+      },
+      {
+        "role": "user",
+        "text": "i want to invest",
+        "at": "2026-06-20T12:45:53.686Z"
+      },
+      {
+        "role": "model",
+        "text": "I've updated your profile to reflect your interest in investing. Considering your existing Savings Plus Account and the idle balance, I think a systematic investment plan could be a good fit. How would you describe your comfort level with market risks - are you okay with taking a bit of risk for potentially higher returns, or do you prefer safer options?",
+        "at": "2026-06-20T12:45:55.224Z"
+      }
+    ]
+  },
+  {
+    "id": "c192d4d8-471a-4ce4-8dfb-7ddfe5a15218",
+    "createdAt": "2026-06-20T15:05:52.173Z",
+    "updatedAt": "2026-06-20T15:05:52.174Z",
+    "profile": {
+      "occupation": "unknown",
+      "primaryGoal": "unclear",
+      "urgency": "unknown",
+      "riskAppetite": "unknown",
+      "notes": ""
+    },
+    "score": null,
+    "tier": "cold",
+    "scoreReasoning": "",
+    "recommendedProducts": [],
+    "recommendationJustification": "",
+    "handoff": null,
+    "existingCustomer": null,
+    "stage": "conversation_started",
+    "messages": []
+  },
+  {
+    "id": "bf5b2a3d-2808-4140-8d0b-89c2d6689d2c",
+    "createdAt": "2026-06-20T15:05:52.448Z",
+    "updatedAt": "2026-06-20T15:05:52.448Z",
+    "profile": {
+      "occupation": "unknown",
+      "primaryGoal": "unclear",
+      "urgency": "unknown",
+      "riskAppetite": "unknown",
+      "notes": ""
+    },
+    "score": null,
+    "tier": "cold",
+    "scoreReasoning": "",
+    "recommendedProducts": [],
+    "recommendationJustification": "",
+    "handoff": null,
+    "existingCustomer": null,
+    "stage": "conversation_started",
+    "messages": []
+  },
+  {
+    "id": "8d9d0ca1-e6a7-4d1f-872c-5aec68cc1be2",
+    "createdAt": "2026-06-20T15:05:55.627Z",
+    "updatedAt": "2026-06-20T15:05:55.627Z",
+    "profile": {
+      "occupation": "unknown",
+      "primaryGoal": "unclear",
+      "urgency": "unknown",
+      "riskAppetite": "unknown",
+      "notes": ""
+    },
+    "score": null,
+    "tier": "cold",
+    "scoreReasoning": "",
+    "recommendedProducts": [],
+    "recommendationJustification": "",
+    "handoff": null,
+    "existingCustomer": null,
+    "stage": "conversation_started",
+    "messages": []
+  },
+  {
+    "id": "92e52037-47d4-41cb-a84f-e51c9cd67650",
+    "createdAt": "2026-06-20T15:05:55.638Z",
+    "updatedAt": "2026-06-20T15:05:55.638Z",
+    "profile": {
+      "occupation": "unknown",
+      "primaryGoal": "unclear",
+      "urgency": "unknown",
+      "riskAppetite": "unknown",
+      "notes": ""
+    },
+    "score": null,
+    "tier": "cold",
+    "scoreReasoning": "",
+    "recommendedProducts": [],
+    "recommendationJustification": "",
+    "handoff": null,
+    "existingCustomer": null,
+    "stage": "conversation_started",
+    "messages": []
   }
 ]
